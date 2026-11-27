@@ -14,6 +14,8 @@
 	limitations under the License.
 */
 
+// Modified by Alex Zhuravlev, 2023.
+
 // Package api lets you integrate pdfcpu's operations into your Go backend.
 //
 // There are two api layers supporting all pdfcpu operations:

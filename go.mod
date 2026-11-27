@@ -1,3 +1,6 @@
+// Modified by Alex Zhuravlev, 2023.
+// The dependency changes also updated go.sum.
+
 module github.com/alexzh7/pdfcpu
 
 go 1.18

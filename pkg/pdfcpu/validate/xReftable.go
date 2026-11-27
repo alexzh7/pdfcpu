@@ -14,6 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+// Modified by Alex Zhuravlev, 2023.
+
 // Package validate implements validation against PDF 32000-1:2008.
 package validate
 

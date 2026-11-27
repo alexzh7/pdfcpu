@@ -14,6 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+// Modified by Alex Zhuravlev, 2023.
+
 package model
 
 import "github.com/alexzh7/pdfcpu/pkg/pdfcpu/types"

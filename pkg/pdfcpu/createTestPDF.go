@@ -14,6 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+// Modified by Alex Zhuravlev, 2023.
+
 package pdfcpu
 
 // Functions needed to create a test.pdf that gets used for validation testing (see process_test.go)
